@@ -1,5 +1,7 @@
 # OrbStack Provider for Devsy
 
+> Development has moved to [devsy-org/providers](https://github.com/devsy-org/providers/tree/main/orbstack). This repository only hosts releases. Open issues and pull requests there.
+
 Runs Devsy workspaces inside [OrbStack](https://orbstack.dev) Linux machines on
 macOS. Each workspace gets an OrbStack machine; the provider installs Docker in
 the machine and the devcontainer is deployed by Devsy's Docker driver, so
